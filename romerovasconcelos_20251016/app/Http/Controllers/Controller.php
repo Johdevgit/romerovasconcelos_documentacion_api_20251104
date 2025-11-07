@@ -5,6 +5,7 @@ use OpenAPI\Attributes as OA;
 
 
 /**
+ * @OA\OpenApi(
  * @OA\Info(
  *     version="1.0.0",
  *     title="Documentacion de API de Johan Jossue Romero Vasconcelos",
@@ -17,6 +18,7 @@ use OpenAPI\Attributes as OA;
  *         url="http://www.apache.org/licenses/LICENSE-2.0.html"
  *     )
  *     
+ * )
  * )
  * 
  * @OA\Server(
@@ -36,7 +38,7 @@ use OpenAPI\Attributes as OA;
  * 
  * @OA\SecurityScheme(
  *   securityScheme="bearerAuth",
- *   type="httpp",
+ *   type="http",
  *   scheme="bearer",
  *   name="Authorization",
  *   in="header"
